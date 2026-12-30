@@ -1,0 +1,40 @@
+ body {
+      font-family: Arial, sans-serif;
+      background: #0b1220;
+      color: #00ffcc;
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    #clockBox {
+      background: #000;
+      padding: 50px 50px;
+      display: inline-block;
+      box-shadow: 0 0 8px 2px #00ffcc;
+      border-radius: 50%;
+      height: 200px;
+      width: 220px;
+      border-top: 5px groove white;
+      border-bottom: 5px groove white;
+
+    }
+
+    #time {
+      font-size: 50px;
+      font-weight: bold;
+      letter-spacing: 3px;
+      
+    }
+
+    #date {
+      font-size: 22px;
+      margin-top: 10px;
+      color: #ccc;
+    }
+
+    #day {
+      font-size: 26px;
+      margin-top: 5px;
+      color: #ffcc00;
+      font-weight: bold;
+    }
